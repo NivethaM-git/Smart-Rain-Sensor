@@ -1,2 +1,3 @@
 # Smart-Rain-Sensor
-Estimating Travel Demand means predicting how many people will travel between different places. This helps in planning better roads, buses, and trains to avoid traffic and improve transportation.
+
+The Smart Rain Sensor is an IoT-based system designed to detect rainfall in real time and trigger automated actions or alerts. It uses a rain detection sensor integrated with a microcontroller to monitor weather conditions and respond intelligently. This project is useful for smart agriculture, automated window control, weather monitoring, and water conservation systems.
